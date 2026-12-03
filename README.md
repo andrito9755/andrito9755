@@ -2,7 +2,7 @@
 
 zsh terminal
 
-precmd() {
+    precmd() {
     local RESET="%f"
     local CYAN="%F{cyan}"
     local GREEN="%F{green}"
@@ -48,6 +48,6 @@ precmd() {
     local DIR_PROMPT="${CYAN}%~${RESET}"      # current dir
 
     PS1=" ${EXIT_PROMPT}${PYTHON_ENV_PROMPT}${TIME_PROMPT} ${DIR_PROMPT} ${GIT_PROMPT}"$'\n'"${BLUE}➜${RESET} "
-}
+    }
 
-code () { VSCODE_CWD="$PWD" open -n -b "com.microsoft.VSCode" --args $* ;}
+    code () { VSCODE_CWD="$PWD" open -n -b "com.microsoft.VSCode" --args $* ;}
