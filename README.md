@@ -29,7 +29,7 @@ zsh terminal
     # SHOW the active Pythong environment
     if [ -n "$VIRTUAL_ENV" ]; then
     local PYTHON_ENV_PROMPT="${YELLOW}🐍 ${VIRTUAL_ENV:t}${RESET} "
-    elif [ -n "$CONDA_DEFAULT_ENV"]; then
+    elif [ -n "$CONDA_DEFAULT_ENV" ]; then
     local PYTHON_ENV_PROMPT="${YELLOW}🐍 ${CONDA_DEFAULT_ENV}${RESET} "
     else 
     local PYTHON_ENV_PROMPT=""
