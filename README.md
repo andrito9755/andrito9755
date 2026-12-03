@@ -26,7 +26,7 @@ zsh terminal
         local GIT_PROMPT=""
     fi
     
-    # SHOW the active Pythong environment
+    # SHOW the active Python environment
     if [ -n "$VIRTUAL_ENV" ]; then
     local PYTHON_ENV_PROMPT="${YELLOW}🐍 ${VIRTUAL_ENV:t}${RESET} "
     elif [ -n "$CONDA_DEFAULT_ENV" ]; then
